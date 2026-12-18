@@ -1,8 +1,8 @@
 {
-    "version":  "1.2.0",
-    "notes":  "Rendu recolorage pro sans bavures : courbe gamma conservant les ombres/coutures profondes (fini l\u0027effet delave) + adoucissement anti-crénelage automatique des bords du masque de protection.",
-    "downloadUrl":  "https://github.com/Blue-TTV/atelier-v-releases/releases/download/v1.2.0/ATELIER-V_Portable.zip",
-    "sha256":  "D4B4488954138C7B8EA247DD4C31BAE975B6D999B45F48474C87647EC197E707",
-    "sizeBytes":  89812642,
-    "publishedAt":  "2026-12-18T21:05:58Z"
+    "version":  "1.2.1",
+    "notes":  "Nouveau mode Auto-detecter piece 3D (1 clic, sans precision) : detecte automatiquement tout l\u0027ilot UV 3D exact (poche, velcro, sangle, zip, manche) au pixel pres sans tracer aucun point.",
+    "downloadUrl":  "https://github.com/Blue-TTV/atelier-v-releases/releases/download/v1.2.1/ATELIER-V_Portable.zip",
+    "sha256":  "96045A8E8003D4F4E0A2E56D03C19A5E1E737D7604F66C182CDDABC1C525D671",
+    "sizeBytes":  89813561,
+    "publishedAt":  "2026-12-18T21:09:32Z"
 }
