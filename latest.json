@@ -1,8 +1,8 @@
 {
-    "version":  "1.1.9",
-    "notes":  "Suppression du voile bleu en 3D/export YTD + nouveau Lasso polygonal (clic point par point, fermer sur le 1er point ou Valider, annuler dernier point).",
-    "downloadUrl":  "https://github.com/Blue-TTV/atelier-v-releases/releases/download/v1.1.9/ATELIER-V_Portable.zip",
-    "sha256":  "AC028548E83997339D8BAA2B85293DF32158EE469D3BBC1145488DE1CB4B07F7",
-    "sizeBytes":  89812638,
-    "publishedAt":  "2026-12-18T19:21:07Z"
+    "version":  "1.2.0",
+    "notes":  "Rendu recolorage pro sans bavures : courbe gamma conservant les ombres/coutures profondes (fini l\u0027effet delave) + adoucissement anti-crénelage automatique des bords du masque de protection.",
+    "downloadUrl":  "https://github.com/Blue-TTV/atelier-v-releases/releases/download/v1.2.0/ATELIER-V_Portable.zip",
+    "sha256":  "D4B4488954138C7B8EA247DD4C31BAE975B6D999B45F48474C87647EC197E707",
+    "sizeBytes":  89812642,
+    "publishedAt":  "2026-12-18T21:05:58Z"
 }
