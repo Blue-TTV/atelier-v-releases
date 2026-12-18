@@ -1,8 +1,8 @@
 {
-    "version":  "1.1.6",
-    "notes":  "Les selections Lasso restent desormais affichees en pointilles cyan/noir apres relachement (avec bouton Masquer/Afficher contour) pour voir exactement les zones protegees.",
-    "downloadUrl":  "https://github.com/Blue-TTV/atelier-v-releases/releases/download/v1.1.6/ATELIER-V_Portable.zip",
-    "sha256":  "9D825E8E4DFF5261E2F4D1B7271644C1F648BB3AB4BD2908C6C0B015D9A2B815",
-    "sizeBytes":  89812013,
-    "publishedAt":  "2026-12-18T19:10:08Z"
+    "version":  "1.1.7",
+    "notes":  "Fix critique Lasso / Baguette magique / Peindre zone : la protection des zones selectionnees s\u0027applique desormais reellement et garde 100% la couleur d\u0027origine avec contour pointille cyan persistant.",
+    "downloadUrl":  "https://github.com/Blue-TTV/atelier-v-releases/releases/download/v1.1.7/ATELIER-V_Portable.zip",
+    "sha256":  "2B3662FADDE3C7DC61EC5B80FAE2C4A2B059F7637B490E5A118B26A667CCB28D",
+    "sizeBytes":  89812022,
+    "publishedAt":  "2026-12-18T19:15:19Z"
 }
