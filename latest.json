@@ -1,8 +1,8 @@
 {
-    "version":  "1.1.7",
-    "notes":  "Fix critique Lasso / Baguette magique / Peindre zone : la protection des zones selectionnees s\u0027applique desormais reellement et garde 100% la couleur d\u0027origine avec contour pointille cyan persistant.",
-    "downloadUrl":  "https://github.com/Blue-TTV/atelier-v-releases/releases/download/v1.1.7/ATELIER-V_Portable.zip",
-    "sha256":  "2B3662FADDE3C7DC61EC5B80FAE2C4A2B059F7637B490E5A118B26A667CCB28D",
-    "sizeBytes":  89812022,
-    "publishedAt":  "2026-12-18T19:15:19Z"
+    "version":  "1.1.8",
+    "notes":  "Suppression du voile bleu/cyan sur l\u0027apercu 3D et l\u0027export YTD : les zones protegees affichent desormais 100% leur vraie couleur d\u0027origine en 3D (seul le contour pointille 2D reste visible).",
+    "downloadUrl":  "https://github.com/Blue-TTV/atelier-v-releases/releases/download/v1.1.8/ATELIER-V_Portable.zip",
+    "sha256":  "5AC481D0E3A829F89EE658F329BCE639E170F234744E14A67BB21C622D89F7E6",
+    "sizeBytes":  89811968,
+    "publishedAt":  "2026-12-18T19:20:16Z"
 }
