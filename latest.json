@@ -1,8 +1,8 @@
 {
-    "version":  "1.1.5",
-    "notes":  "Lasso haute precision : trace pointille cyan/noir net en SVG en direct + remplissage translucide + masque de protection 1024x1024 haute definition (4x plus precis).",
-    "downloadUrl":  "https://github.com/Blue-TTV/atelier-v-releases/releases/download/v1.1.5/ATELIER-V_Portable.zip",
-    "sha256":  "1BCDC00CA8350D1D851B817F222F8283E80681C658CE8D439BE043842DD17FA8",
-    "sizeBytes":  89811791,
-    "publishedAt":  "2026-12-18T19:05:10Z"
+    "version":  "1.1.6",
+    "notes":  "Les selections Lasso restent desormais affichees en pointilles cyan/noir apres relachement (avec bouton Masquer/Afficher contour) pour voir exactement les zones protegees.",
+    "downloadUrl":  "https://github.com/Blue-TTV/atelier-v-releases/releases/download/v1.1.6/ATELIER-V_Portable.zip",
+    "sha256":  "9D825E8E4DFF5261E2F4D1B7271644C1F648BB3AB4BD2908C6C0B015D9A2B815",
+    "sizeBytes":  89812013,
+    "publishedAt":  "2026-12-18T19:10:08Z"
 }
