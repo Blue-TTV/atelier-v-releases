@@ -1,8 +1,8 @@
 {
-    "version":  "1.1.3",
-    "notes":  "Protection d\u0027elements lors du changement de couleur de base : bouton Peindre zone / Gomme (masque cyan) + options 1-clic Proteger zones claires (logos blancs) et Proteger zones sombres (details noirs).",
-    "downloadUrl":  "https://github.com/Blue-TTV/atelier-v-releases/releases/download/v1.1.3/ATELIER-V_Portable.zip",
-    "sha256":  "667729DF00FE535693C48E25B4D67BF60E9D07052D01DDD9E5EA838A1F089569",
-    "sizeBytes":  89810605,
-    "publishedAt":  "2026-12-18T18:40:13Z"
+    "version":  "1.1.4",
+    "notes":  "Ajout du Lasso (entourer un detail a main levee) et de la Baguette magique (detection auto d\u0027un detail/logo en 1 clic avec tolerance reglable) pour proteger les zones a garder intactes.",
+    "downloadUrl":  "https://github.com/Blue-TTV/atelier-v-releases/releases/download/v1.1.4/ATELIER-V_Portable.zip",
+    "sha256":  "B7B5C5D414E925E471357716C35FD406F16EF399A90CC0F3FBC1AF6E6C928CBA",
+    "sizeBytes":  89811504,
+    "publishedAt":  "2026-12-18T18:59:34Z"
 }
