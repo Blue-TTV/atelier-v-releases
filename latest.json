@@ -1,8 +1,8 @@
 {
-    "version":  "1.1.8",
-    "notes":  "Suppression du voile bleu/cyan sur l\u0027apercu 3D et l\u0027export YTD : les zones protegees affichent desormais 100% leur vraie couleur d\u0027origine en 3D (seul le contour pointille 2D reste visible).",
-    "downloadUrl":  "https://github.com/Blue-TTV/atelier-v-releases/releases/download/v1.1.8/ATELIER-V_Portable.zip",
-    "sha256":  "5AC481D0E3A829F89EE658F329BCE639E170F234744E14A67BB21C622D89F7E6",
-    "sizeBytes":  89811968,
-    "publishedAt":  "2026-12-18T19:20:16Z"
+    "version":  "1.1.9",
+    "notes":  "Suppression du voile bleu en 3D/export YTD + nouveau Lasso polygonal (clic point par point, fermer sur le 1er point ou Valider, annuler dernier point).",
+    "downloadUrl":  "https://github.com/Blue-TTV/atelier-v-releases/releases/download/v1.1.9/ATELIER-V_Portable.zip",
+    "sha256":  "AC028548E83997339D8BAA2B85293DF32158EE469D3BBC1145488DE1CB4B07F7",
+    "sizeBytes":  89812638,
+    "publishedAt":  "2026-12-18T19:21:07Z"
 }
