@@ -1,8 +1,8 @@
 {
-    "version":  "1.1.4",
-    "notes":  "Ajout du Lasso (entourer un detail a main levee) et de la Baguette magique (detection auto d\u0027un detail/logo en 1 clic avec tolerance reglable) pour proteger les zones a garder intactes.",
-    "downloadUrl":  "https://github.com/Blue-TTV/atelier-v-releases/releases/download/v1.1.4/ATELIER-V_Portable.zip",
-    "sha256":  "B7B5C5D414E925E471357716C35FD406F16EF399A90CC0F3FBC1AF6E6C928CBA",
-    "sizeBytes":  89811504,
-    "publishedAt":  "2026-12-18T18:59:34Z"
+    "version":  "1.1.5",
+    "notes":  "Lasso haute precision : trace pointille cyan/noir net en SVG en direct + remplissage translucide + masque de protection 1024x1024 haute definition (4x plus precis).",
+    "downloadUrl":  "https://github.com/Blue-TTV/atelier-v-releases/releases/download/v1.1.5/ATELIER-V_Portable.zip",
+    "sha256":  "1BCDC00CA8350D1D851B817F222F8283E80681C658CE8D439BE043842DD17FA8",
+    "sizeBytes":  89811791,
+    "publishedAt":  "2026-12-18T19:05:10Z"
 }
