@@ -1,8 +1,8 @@
 {
-    "version":  "1.2.1",
-    "notes":  "Nouveau mode Auto-detecter piece 3D (1 clic, sans precision) : detecte automatiquement tout l\u0027ilot UV 3D exact (poche, velcro, sangle, zip, manche) au pixel pres sans tracer aucun point.",
-    "downloadUrl":  "https://github.com/Blue-TTV/atelier-v-releases/releases/download/v1.2.1/ATELIER-V_Portable.zip",
-    "sha256":  "96045A8E8003D4F4E0A2E56D03C19A5E1E737D7604F66C182CDDABC1C525D671",
-    "sizeBytes":  89813561,
-    "publishedAt":  "2026-12-18T21:09:32Z"
+    "version":  "1.2.2",
+    "notes":  "Auto-detecter piece 3D intelligent : s\u0027arrete desormais automatiquement sur les aretes et plis 3D (poches, velcros, sangles, boucles) au lieu de selectionner tout le vetement.",
+    "downloadUrl":  "https://github.com/Blue-TTV/atelier-v-releases/releases/download/v1.2.2/ATELIER-V_Portable.zip",
+    "sha256":  "1DD02D9ADDCA218148376F5503DE7915EFF28DC62B03766A446EB1DC69EF4F28",
+    "sizeBytes":  89813794,
+    "publishedAt":  "2026-12-18T21:12:27Z"
 }
