@@ -1,8 +1,8 @@
 {
-    "version":  "1.1.0",
-    "notes":  "Glisser-deposer des calques, etirement libre texte/image (4 cotes), auto-detection GTA V amelioree et systeme d\u0027auto-update integre.",
-    "downloadUrl":  "https://github.com/Blue-TTV/atelier-v-releases/releases/download/v1.1.0/ATELIER-V_Portable.zip",
-    "sha256":  "C076F99F3FF3DB98EF727BD1F4982FCC211B74F07E4F12E4B4C2DD2D38C258AF",
-    "sizeBytes":  90112245,
-    "publishedAt":  "2026-12-18T17:39:52Z"
+    "version":  "1.1.1",
+    "notes":  "Sliders ultra-fluides 60 FPS (proxy 512px + RAF), vrai recolorage de couleur de base (fonctionne meme sur vetements noirs/blancs), et fix remplacement propre wwwroot lors des MAJ auto.",
+    "downloadUrl":  "https://github.com/Blue-TTV/atelier-v-releases/releases/download/v1.1.1/ATELIER-V_Portable.zip",
+    "sha256":  "2C6B3B08949EAB0D4D797EBC7D9606573CC1F6CD475259A57FFFE399BF9DD1B4",
+    "sizeBytes":  89809068,
+    "publishedAt":  "2026-12-18T18:28:14Z"
 }
