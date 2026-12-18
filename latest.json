@@ -1,8 +1,8 @@
 {
-    "version":  "1.2.2",
-    "notes":  "Auto-detecter piece 3D intelligent : s\u0027arrete desormais automatiquement sur les aretes et plis 3D (poches, velcros, sangles, boucles) au lieu de selectionner tout le vetement.",
-    "downloadUrl":  "https://github.com/Blue-TTV/atelier-v-releases/releases/download/v1.2.2/ATELIER-V_Portable.zip",
-    "sha256":  "1DD02D9ADDCA218148376F5503DE7915EFF28DC62B03766A446EB1DC69EF4F28",
-    "sizeBytes":  89813794,
-    "publishedAt":  "2026-12-18T21:12:27Z"
+    "version":  "1.2.3",
+    "notes":  "Affichage du contour pointille cyan/noir autour de la piece 3D detectee automatiquement en 1 clic (pour voir exactement ce qui est protege).",
+    "downloadUrl":  "https://github.com/Blue-TTV/atelier-v-releases/releases/download/v1.2.3/ATELIER-V_Portable.zip",
+    "sha256":  "52541254CF5DE0E23D02B892331A09A8076865C6C2D48D888E08A3E319490017",
+    "sizeBytes":  89814032,
+    "publishedAt":  "2026-12-18T21:13:49Z"
 }
