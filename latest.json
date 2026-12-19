@@ -1,8 +1,8 @@
 {
-    "version":  "1.2.4",
-    "notes":  "Detection automatique instantanee des bras (uppr) selon la geometrie 3D des manches : masque automatiquement les avant-bras sur manches longues (fini les bras qui passent a travers) et affiche l\u0027ID uppr FiveM recommande (uppr 4 / 3 / 0 / 15 / 14).",
-    "downloadUrl":  "https://github.com/Blue-TTV/atelier-v-releases/releases/download/v1.2.4/ATELIER-V_Portable.zip",
-    "sha256":  "1C696851E51FBFA18B9DBDF766C8211748D2FF161A7141B796D9EDC8BACEDF03",
-    "sizeBytes":  89814272,
-    "publishedAt":  "2026-12-19T02:48:58Z"
+    "version":  "1.2.5",
+    "notes":  "Anti-clipping poitrine et epaules sur les Peds Femme et Homme : le torse nu sous les hauts/gilets est automatiquement ajuste pour ne plus jamais passer a travers les vetements.",
+    "downloadUrl":  "https://github.com/Blue-TTV/atelier-v-releases/releases/download/v1.2.5/ATELIER-V_Portable.zip",
+    "sha256":  "E710E9BAAD540CC9CB3B86E7E593B08F3FBC9FD376F8C8543C7C079E910EE9F9",
+    "sizeBytes":  89814301,
+    "publishedAt":  "2026-12-19T02:50:41Z"
 }
