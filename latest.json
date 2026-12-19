@@ -1,8 +1,8 @@
 {
-    "version":  "1.2.5",
-    "notes":  "Anti-clipping poitrine et epaules sur les Peds Femme et Homme : le torse nu sous les hauts/gilets est automatiquement ajuste pour ne plus jamais passer a travers les vetements.",
-    "downloadUrl":  "https://github.com/Blue-TTV/atelier-v-releases/releases/download/v1.2.5/ATELIER-V_Portable.zip",
-    "sha256":  "E710E9BAAD540CC9CB3B86E7E593B08F3FBC9FD376F8C8543C7C079E910EE9F9",
-    "sizeBytes":  89814301,
-    "publishedAt":  "2026-12-19T02:50:41Z"
+    "version":  "1.2.6",
+    "notes":  "Masquage automatique garanti du torse nu (uppr) sous tous les pulls/hauts a manches longues et hauts Femme (fini le haut bleu qui depasse a travers le sweat !).",
+    "downloadUrl":  "https://github.com/Blue-TTV/atelier-v-releases/releases/download/v1.2.6/ATELIER-V_Portable.zip",
+    "sha256":  "22D1A8165FA652AEE4F0C09F619DBC21077717DE18583BF6D8829C712A733DBB",
+    "sizeBytes":  89814294,
+    "publishedAt":  "2026-12-19T13:31:21Z"
 }
