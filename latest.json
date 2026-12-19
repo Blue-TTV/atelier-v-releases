@@ -1,8 +1,8 @@
 {
-    "version":  "1.2.3",
-    "notes":  "Affichage du contour pointille cyan/noir autour de la piece 3D detectee automatiquement en 1 clic (pour voir exactement ce qui est protege).",
-    "downloadUrl":  "https://github.com/Blue-TTV/atelier-v-releases/releases/download/v1.2.3/ATELIER-V_Portable.zip",
-    "sha256":  "52541254CF5DE0E23D02B892331A09A8076865C6C2D48D888E08A3E319490017",
-    "sizeBytes":  89814032,
-    "publishedAt":  "2026-12-18T21:13:49Z"
+    "version":  "1.2.4",
+    "notes":  "Detection automatique instantanee des bras (uppr) selon la geometrie 3D des manches : masque automatiquement les avant-bras sur manches longues (fini les bras qui passent a travers) et affiche l\u0027ID uppr FiveM recommande (uppr 4 / 3 / 0 / 15 / 14).",
+    "downloadUrl":  "https://github.com/Blue-TTV/atelier-v-releases/releases/download/v1.2.4/ATELIER-V_Portable.zip",
+    "sha256":  "1C696851E51FBFA18B9DBDF766C8211748D2FF161A7141B796D9EDC8BACEDF03",
+    "sizeBytes":  89814272,
+    "publishedAt":  "2026-12-19T02:48:58Z"
 }
