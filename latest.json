@@ -1,8 +1,8 @@
 {
-    "version":  "1.3.1",
-    "notes":  "Delimitation UV par piece/ilot automatique sur tous les modeles et toutes les textures (vetements, armes, props, vehicules) : bouton UV Contours (bordures externes nettes + coutures 3D sans toile d\u0027araignee) -\u003e UV Maillage -\u003e UV Off.",
-    "downloadUrl":  "https://github.com/Blue-TTV/atelier-v-releases/releases/download/v1.3.1/ATELIER-V_Portable.zip",
-    "sha256":  "16F780B4A477CA7BB204FA29E2DB6D7D69D9046585AADFD26F0303853DF40680",
-    "sizeBytes":  89818357,
-    "publishedAt":  "2026-12-20T17:00:13Z"
+    "version":  "1.3.2",
+    "publishedAt":  "2026-12-20T17:05:24Z",
+    "downloadUrl":  "https://github.com/Blue-TTV/atelier-v-releases/releases/download/v1.3.2/ATELIER-V_Portable.zip",
+    "sha256":  "8c4677bf493c6d5984be67c8587dc4156b323b58a274a917229087ad2bba90d0",
+    "sizeBytes":  89818823,
+    "releaseNotes":  "UV + Coutures texture (délimite les bandes MOLLE unifiées) + Auto-Sangle / Carré en 1 clic"
 }
