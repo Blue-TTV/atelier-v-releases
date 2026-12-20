@@ -1,8 +1,8 @@
 {
-    "version":  "1.3.0",
-    "notes":  "Studio Multi-Matieres \u0026 Masques de fusion (niveau Photoshop) : creer des calques masques independants par zone (Recolorer la zone -\u003e Nouveau calque, Materiau Carbone Kevlar 1-clic, Appliquer n\u0027importe quelle texture/motif dans une zone, Inverser selection).",
-    "downloadUrl":  "https://github.com/Blue-TTV/atelier-v-releases/releases/download/v1.3.0/ATELIER-V_Portable.zip",
-    "sha256":  "CFF9F625DAE347AE24632E9F1D3FB572D3F8BB90D4E3103E3C80F0DF417DFE11",
-    "sizeBytes":  89817614,
-    "publishedAt":  "2026-12-20T15:02:46Z"
+    "version":  "1.3.1",
+    "notes":  "Delimitation UV par piece/ilot automatique sur tous les modeles et toutes les textures (vetements, armes, props, vehicules) : bouton UV Contours (bordures externes nettes + coutures 3D sans toile d\u0027araignee) -\u003e UV Maillage -\u003e UV Off.",
+    "downloadUrl":  "https://github.com/Blue-TTV/atelier-v-releases/releases/download/v1.3.1/ATELIER-V_Portable.zip",
+    "sha256":  "16F780B4A477CA7BB204FA29E2DB6D7D69D9046585AADFD26F0303853DF40680",
+    "sizeBytes":  89818357,
+    "publishedAt":  "2026-12-20T17:00:13Z"
 }
