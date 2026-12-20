@@ -1,8 +1,8 @@
 {
-    "version":  "1.2.6",
-    "notes":  "Masquage automatique garanti du torse nu (uppr) sous tous les pulls/hauts a manches longues et hauts Femme (fini le haut bleu qui depasse a travers le sweat !).",
-    "downloadUrl":  "https://github.com/Blue-TTV/atelier-v-releases/releases/download/v1.2.6/ATELIER-V_Portable.zip",
-    "sha256":  "22D1A8165FA652AEE4F0C09F619DBC21077717DE18583BF6D8829C712A733DBB",
-    "sizeBytes":  89814294,
-    "publishedAt":  "2026-12-19T13:31:21Z"
+    "version":  "1.2.7",
+    "notes":  "Nouvel outil Rectangle (clique-glisse parfait pour isoler les straps MOLLE et velcros carres en 1 seconde) + Baguette intelligente a detection de coutures (s\u0027arrete sur les bordures sombres + affiche le contour pointille cyan).",
+    "downloadUrl":  "https://github.com/Blue-TTV/atelier-v-releases/releases/download/v1.2.7/ATELIER-V_Portable.zip",
+    "sha256":  "2BE65B57C37857859F741ECFB36B2924D98792AEB59839EF6A62F7B8134C1B91",
+    "sizeBytes":  89815178,
+    "publishedAt":  "2026-12-20T14:49:39Z"
 }
