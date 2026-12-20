@@ -1,8 +1,8 @@
 {
-    "version":  "1.2.8",
-    "notes":  "Suppression du halo/bavure de 4px sur les bords des zones protegees : masque passe en 2048x2048 natif avec contour ultra-net 0.6px (zero couleur qui bave sur les straps/velcros).",
-    "downloadUrl":  "https://github.com/Blue-TTV/atelier-v-releases/releases/download/v1.2.8/ATELIER-V_Portable.zip",
-    "sha256":  "9304E6368FB4B7088BB4B4AB2A110114722C01F9793D5C2DAD0DC9D9DE3D2D0A",
-    "sizeBytes":  89815171,
-    "publishedAt":  "2026-12-20T14:58:17Z"
+    "version":  "1.3.0",
+    "notes":  "Studio Multi-Matieres \u0026 Masques de fusion (niveau Photoshop) : creer des calques masques independants par zone (Recolorer la zone -\u003e Nouveau calque, Materiau Carbone Kevlar 1-clic, Appliquer n\u0027importe quelle texture/motif dans une zone, Inverser selection).",
+    "downloadUrl":  "https://github.com/Blue-TTV/atelier-v-releases/releases/download/v1.3.0/ATELIER-V_Portable.zip",
+    "sha256":  "CFF9F625DAE347AE24632E9F1D3FB572D3F8BB90D4E3103E3C80F0DF417DFE11",
+    "sizeBytes":  89817614,
+    "publishedAt":  "2026-12-20T15:02:46Z"
 }
