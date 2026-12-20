@@ -1,8 +1,8 @@
 {
-    "version":  "1.3.2",
-    "publishedAt":  "2026-12-20T17:05:24Z",
-    "downloadUrl":  "https://github.com/Blue-TTV/atelier-v-releases/releases/download/v1.3.2/ATELIER-V_Portable.zip",
-    "sha256":  "8c4677bf493c6d5984be67c8587dc4156b323b58a274a917229087ad2bba90d0",
-    "sizeBytes":  89818823,
-    "releaseNotes":  "UV + Coutures texture (délimite les bandes MOLLE unifiées) + Auto-Sangle / Carré en 1 clic"
+    "version":  "1.3.3",
+    "publishedAt":  "2026-12-20T17:37:33Z",
+    "downloadUrl":  "https://github.com/Blue-TTV/atelier-v-releases/releases/download/v1.3.3/ATELIER-V_Portable.zip",
+    "sha256":  "c2c728f2694f5e18002b66f7342626fc7576784e32c046107e26ba530899ff2c",
+    "sizeBytes":  89819312,
+    "releaseNotes":  "Auto-Sangle MOLLE recalibré sans débordement (±1px) + bouton Annuler dernière zone"
 }
